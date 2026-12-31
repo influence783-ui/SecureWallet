@@ -1,0 +1,8 @@
+{
+  "description": "SecureWallet, a premium multi-chain crypto and P2P digital wallet platform with user and admin dashboards.",
+  "entry": "client/dist/index.html",
+  "name": "SecureWallet",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "securewallet"
+}
